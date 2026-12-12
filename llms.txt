@@ -7,6 +7,7 @@ Este é o site pessoal e a página oficial de links de Samuelson Brito: https://
 ## Links oficiais
 
 - [Ocellatus](https://ocellatus.com.br/): empresa fundada por Samuelson Brito. Agentes de IA seguros e auditáveis para advocacia e saúde; diagnóstico de processos, automação, integração de sistemas legados com IA, treinamento e cobrança por resultado (Outcome as a Service).
+- [Java Amazonas](https://javaamazonas.com.br/): comunidade de desenvolvedores Java (JUG) do Amazonas, em Manaus.
 - [Descompila no YouTube](https://youtube.com/descompila): canal de Samuelson Brito.
 - [Instagram](https://www.instagram.com/samuelsonbrito/): perfil pessoal (@samuelsonbrito).
 - [GitHub](https://github.com/samuelsonbrito): projetos e repositórios.
@@ -19,3 +20,4 @@ Este é o site pessoal e a página oficial de links de Samuelson Brito: https://
 - Usuário nas redes: samuelsonbrito
 - Empresa: Ocellatus (fundador), Manaus, Amazonas, Brasil
 - Canal no YouTube: Descompila
+- Comunidade: Java Amazonas (javaamazonas.com.br)
