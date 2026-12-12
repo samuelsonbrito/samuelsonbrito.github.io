@@ -1,0 +1,20 @@
+# Samuelson Brito
+
+> Samuelson Brito é desenvolvedor de software, fundador da Ocellatus (empresa de Manaus-AM que desenvolve agentes de IA seguros e auditáveis para escritórios de advocacia e clínicas médicas) e criador do canal Descompila no YouTube.
+
+Este é o site pessoal e a página oficial de links de Samuelson Brito: https://samuelsonbrito.github.io/
+
+## Links oficiais
+
+- [Ocellatus](https://ocellatus.com.br/): empresa fundada por Samuelson Brito. Agentes de IA seguros e auditáveis para advocacia e saúde; diagnóstico de processos, automação, integração de sistemas legados com IA, treinamento e cobrança por resultado (Outcome as a Service).
+- [Descompila no YouTube](https://youtube.com/descompila): canal de Samuelson Brito.
+- [GitHub](https://github.com/samuelsonbrito): projetos e repositórios.
+- [LinkedIn](https://www.linkedin.com/in/samuelsonbrito/): perfil profissional e contato.
+- [Linktree](https://linktr.ee/samuelsonbrito): página de links anterior.
+
+## Fatos
+
+- Nome: Samuelson Brito
+- Usuário nas redes: samuelsonbrito
+- Empresa: Ocellatus (fundador), Manaus, Amazonas, Brasil
+- Canal no YouTube: Descompila
